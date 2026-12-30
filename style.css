@@ -7,8 +7,8 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  padding: 24px;
+  gap: 0;
+  padding: 0;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -17,11 +17,11 @@ body {
   margin: 48px 0 0;
   text-align: center;
   color: #f0c05a;
-  font-size: 2.2rem;
+  font-size: clamp(1.3rem, 6vw, 2.2rem);
 }
 
 .choco-card {
-  flex: 0 0 calc((100% - 60px) / 6);
+  flex: 0 0 calc(100% / 6);
   min-width: 0;
   box-sizing: border-box;
   container-type: inline-size;
