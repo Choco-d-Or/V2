@@ -17,7 +17,7 @@ body {
   margin: 48px 0 0;
   text-align: center;
   color: #f0c05a;
-  font-size: clamp(1rem, 4.5vw, 1.5rem);
+  font-size: clamp(0.85rem, 3.5vw, 1.15rem);
 }
 
 .choco-card {
@@ -57,7 +57,7 @@ body {
 
 .choco-name {
   margin: 0;
-  font-size: 9cqw;
+  font-size: 11cqw;
   color: #f0c05a;
 }
 
